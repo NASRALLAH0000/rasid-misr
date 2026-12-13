@@ -52,7 +52,6 @@ tailwind.config = {
       <a href="#home" class="hover:text-amber-400 transition">الرئيسية</a>
       <a href="#features" class="hover:text-amber-400 transition">المميزات</a>
       <a href="#forecast" class="hover:text-amber-400 transition">توقعات المحافظات</a>
-      <a href="#newsletter" class="hover:text-amber-400 transition">النشرة البريدية</a>
     </div>
     <div class="hidden lg:flex items-center gap-2 text-xs font-bold text-slate-300">
       <span class="relative flex h-2.5 w-2.5"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span><span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400"></span></span>
@@ -67,7 +66,6 @@ tailwind.config = {
     <a href="#home" class="block px-3 py-2.5 rounded-lg hover:bg-white/10">الرئيسية</a>
     <a href="#features" class="block px-3 py-2.5 rounded-lg hover:bg-white/10">المميزات</a>
     <a href="#forecast" class="block px-3 py-2.5 rounded-lg hover:bg-white/10">توقعات المحافظات</a>
-    <a href="#newsletter" class="block px-3 py-2.5 rounded-lg hover:bg-white/10">النشرة البريدية</a>
   </div>
 </header>
 
@@ -173,41 +171,6 @@ tailwind.config = {
   </div>
 </section>
 
-<!-- ===== Newsletter ===== -->
-<section id="newsletter" class="py-16 sm:py-24 scroll-mt-16">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="relative overflow-hidden rounded-[2rem] bg-gradient-to-l from-sky-900 via-sky-800 to-slate-900 text-white px-6 py-12 sm:p-14">
-      <div class="absolute -top-20 -left-20 text-[12rem] leading-none opacity-10 floaty select-none" aria-hidden="true">✉️</div>
-      <div class="relative grid lg:grid-cols-2 gap-8 items-center">
-        <div>
-          <h2 class="text-3xl sm:text-4xl font-black leading-snug">نشرة راصد مصر البريدية</h2>
-          <p class="mt-3 text-sky-100 leading-8">اشترك ليصلك تنبيه عند تغيّر حالة الطقس في مدينتك: موجات حرارة، رياح قوية، أمطار ساحلية، أو ضباب صباحي على الطرق.</p>
-          <ul class="mt-5 space-y-2 text-sm font-bold text-sky-50">
-            <li class="flex items-center gap-2"><span class="text-amber-400">✓</span> ملخص أسبوعي كل جمعة صباحاً</li>
-            <li class="flex items-center gap-2"><span class="text-amber-400">✓</span> تنبيهات فورية عند الحالات القاسية</li>
-            <li class="flex items-center gap-2"><span class="text-amber-400">✓</span> يمكنك إلغاء الاشتراك في أي وقت</li>
-          </ul>
-        </div>
-        <form id="newsletterForm" class="glass rounded-3xl p-6 sm:p-7" novalidate>
-          <label for="subscriberName" class="block text-sm font-black mb-2">الاسم</label>
-          <input id="subscriberName" name="name" type="text" required autocomplete="name" placeholder="مثال: أحمد محمد"
-            class="w-full rounded-xl bg-white/95 text-slate-900 px-4 py-3 font-semibold placeholder:text-slate-400 focus:outline-none focus:ring-4 focus:ring-amber-400/60">
-          <label for="subscriberEmail" class="block text-sm font-black mt-4 mb-2">البريد الإلكتروني</label>
-          <input id="subscriberEmail" name="email" type="email" required dir="ltr" autocomplete="email" placeholder="you@example.com"
-            class="w-full rounded-xl bg-white/95 text-slate-900 px-4 py-3 font-semibold text-left placeholder:text-slate-400 focus:outline-none focus:ring-4 focus:ring-amber-400/60">
-          <label for="subscriberCity" class="block text-sm font-black mt-4 mb-2">المدينة التي تتابعها</label>
-          <select id="subscriberCity" class="w-full rounded-xl bg-white/95 text-slate-900 px-4 py-3 font-semibold focus:outline-none focus:ring-4 focus:ring-amber-400/60">
-            <option value="القاهرة">القاهرة</option><option value="الإسكندرية">الإسكندرية</option><option value="العريش">العريش</option><option value="شرم الشيخ">شرم الشيخ</option><option value="أسوان">أسوان</option>
-          </select>
-          <button type="submit" class="mt-6 w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-black py-3.5 rounded-xl shadow-lg shadow-amber-500/30 transition">اشترك في النشرة ←</button>
-          <p id="newsletterMsg" class="mt-4 text-sm font-bold leading-7 hidden" role="status" aria-live="polite"></p>
-          <p class="mt-3 text-[11px] text-sky-200 font-semibold">يُحفظ اشتراكك على متصفحك (localStorage) ولا يُرسل لأي خادم من هذه الصفحة.</p>
-        </form>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ===== Footer ===== -->
 <footer class="bg-slate-950 text-slate-300">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid gap-10 md:grid-cols-3">
@@ -221,7 +184,6 @@ tailwind.config = {
         <li><a href="#home" class="hover:text-amber-400 transition">الرئيسية والطقس المباشر</a></li>
         <li><a href="#features" class="hover:text-amber-400 transition">المميزات</a></li>
         <li><a href="#forecast" class="hover:text-amber-400 transition">توقعات المحافظات</a></li>
-        <li><a href="#newsletter" class="hover:text-amber-400 transition">النشرة البريدية</a></li>
       </ul>
     </nav>
     <div>
@@ -249,6 +211,7 @@ const API_URL = (lat, lon) =>
   'https://api.open-meteo.com/v1/forecast?latitude=' + lat + '&longitude=' + lon +
   '&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,weather_code,wind_speed_10m,wind_direction_10m,pressure_msl' +
   '&daily=weather_code,temperature_2m_max,temperature_2m_min,wind_speed_10m_max,precipitation_probability_max,sunrise,sunset' +
+  '&hourly=temperature_2m,apparent_temperature,weather_code,precipitation_probability,wind_speed_10m,is_day' +
   '&timezone=Africa%2FCairo&forecast_days=7';
 
 /* WMO weather codes -> Arabic label + icon (day/night aware where relevant) */
@@ -297,6 +260,11 @@ const fmtDay = (isoDate, opts) => {
   return new Intl.DateTimeFormat('ar-EG-u-nu-latn', opts).format(new Date(y, m - 1, d));
 };
 const fmtTime = (iso) => new Intl.DateTimeFormat('ar-EG-u-nu-latn', { hour: 'numeric', minute: '2-digit' }).format(new Date(iso));
+const fmtHour = (iso) => {
+  const h = Number(iso.slice(11, 13));
+  const h12 = h % 12 === 0 ? 12 : h % 12;
+  return h12 + ':00 ' + (h < 12 ? 'ص' : 'م');
+};
 const windDir = (deg) => {
   const dirs = ['شمالية', 'شمالية شرقية', 'شرقية', 'جنوبية شرقية', 'جنوبية', 'جنوبية غربية', 'غربية', 'شمالية غربية'];
   return dirs[Math.round(deg / 45) % 8];
@@ -391,9 +359,6 @@ function selectCity(id, scroll) {
   renderHeroGrid();
   renderCityTabs();
   renderForecast();
-  const sel = $('subscriberCity');
-  const city = CITIES.find((c) => c.id === id);
-  if (sel && city) sel.value = city.name;
   if (scroll) $('forecast').scrollIntoView({ behavior: 'smooth' });
 }
 
@@ -434,6 +399,26 @@ function renderForecast() {
       + '</div></article>';
   }).join('');
 
+  const hr = d.hourly;
+  let hourCards = '';
+  if (hr && hr.time && hr.time.length) {
+    const nowKey = c.time.slice(0, 13);
+    let startIdx = hr.time.findIndex((t) => t.slice(0, 13) >= nowKey);
+    if (startIdx < 0) startIdx = 0;
+    hourCards = hr.time.slice(startIdx, startIdx + 24).map((t, k) => {
+      const i = startIdx + k;
+      const hw = wmo(hr.weather_code[i], hr.is_day ? hr.is_day[i] : 1);
+      const isNow = k === 0;
+      const rain = hr.precipitation_probability ? hr.precipitation_probability[i] : null;
+      return '<article class="shrink-0 w-[88px] rounded-2xl p-3 text-center border transition ' + (isNow ? 'bg-gradient-to-b from-sky-600 to-sky-500 text-white border-sky-500 shadow-lg shadow-sky-500/25' : 'bg-white border-slate-200 hover:border-sky-300 hover:shadow-md') + '">'
+        + '<div class="text-[11px] font-black ' + (isNow ? 'text-amber-300' : 'text-slate-500') + '">' + (isNow ? 'الآن' : fmtHour(t)) + '</div>'
+        + '<div class="my-1.5 text-2xl" aria-hidden="true">' + hw.icon + '</div>'
+        + '<div class="font-black ' + (isNow ? 'text-white' : 'text-slate-900') + '">' + round(hr.temperature_2m[i]) + '°</div>'
+        + '<div class="mt-1 text-[10px] font-bold ' + (isNow ? 'text-sky-100' : 'text-sky-600') + '">' + (rain === null ? '—' : '🌧️ ' + round(rain) + '%') + '</div>'
+        + '</article>';
+    }).join('');
+  }
+
   $('forecastPanel').innerHTML =
     '<div class="bg-white rounded-[2rem] shadow-xl shadow-sky-100 border border-sky-100 p-6 sm:p-8">'
     + '<div class="grid lg:grid-cols-[1fr_auto] gap-6 items-center">'
@@ -449,33 +434,10 @@ function renderForecast() {
     + '</div>'
     + '<h4 class="mt-8 mb-4 font-black text-lg text-slate-900">توقع 7 أيام — ' + esc(city.name) + '</h4>'
     + '<div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-7 gap-3">' + days + '</div>'
+    + (hourCards ? '<h4 class="mt-8 mb-1 font-black text-lg text-slate-900">الجو ساعة بساعة — أول 24 ساعة</h4><p class="mb-3 text-xs font-bold text-slate-400">اسحب لليسار تشوف باقي الساعات · كل بطاقة ساعة</p><div class="flex gap-2.5 overflow-x-auto no-scrollbar pb-2" role="list">' + hourCards + '</div>' : '')
     + '<p class="mt-5 text-[11px] font-bold text-slate-400">العظمى بالأحمر والصغرى بالأزرق · الرياح قصوى متوقعة · تحديث تلقائي كل 10 دقائق · المصدر Open-Meteo</p>'
     + '</div>';
 }
-
-/* ============ Newsletter (client-side, localStorage) ============ */
-function showNewsletterMsg(text, ok) {
-  const el = $('newsletterMsg');
-  el.textContent = text;
-  el.className = 'mt-4 text-sm font-bold leading-7 rounded-xl px-4 py-3 ' + (ok ? 'bg-emerald-400/20 text-emerald-100 border border-emerald-300/40' : 'bg-rose-400/20 text-rose-100 border border-rose-300/40');
-}
-$('newsletterForm').addEventListener('submit', (e) => {
-  e.preventDefault();
-  const name = $('subscriberName').value.trim();
-  const email = $('subscriberEmail').value.trim();
-  const city = $('subscriberCity').value;
-  if (name.length < 2) { showNewsletterMsg('⚠️ من فضلك أدخل الاسم (حرفين على الأقل).', false); $('subscriberName').focus(); return; }
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { showNewsletterMsg('⚠️ البريد الإلكتروني غير صحيح — تأكد من كتابته بصيغة you@example.com.', false); $('subscriberEmail').focus(); return; }
-  let list = [];
-  try { list = JSON.parse(localStorage.getItem('rasid-newsletter') || '[]'); } catch (_) { list = []; }
-  if (list.some((s) => s.email.toLowerCase() === email.toLowerCase())) {
-    showNewsletterMsg('ℹ️ هذا البريد مشترك بالفعل في نشرة راصد مصر. أهلاً بعودتك، ' + name + '!', true); return;
-  }
-  list.push({ name, email, city, subscribedAt: new Date().toISOString() });
-  try { localStorage.setItem('rasid-newsletter', JSON.stringify(list)); } catch (_) {}
-  showNewsletterMsg('🎉 تم الاشتراك بنجاح يا ' + name + '! سنرسل تنبيهات طقس ' + city + ' إلى ' + email + '. شكراً لاشتراكك في راصد مصر.', true);
-  e.target.reset();
-});
 
 /* ============ UI: menu, clock, init ============ */
 const menuBtn = $('menuBtn'), mobileMenu = $('mobileMenu');
